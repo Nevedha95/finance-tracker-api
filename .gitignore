@@ -1,0 +1,17 @@
+.vs/
+*.user
+*.suo
+*.userprefs
+bin/
+Bin/
+obj/
+Obj/
+packages/
+*.nupkg
+appsettings.json
+appsettings.*.json
+appsettings.Development.json
+.DS_Store
+Thumbs.db
+TestResults/
+*.slnLaunch.user
