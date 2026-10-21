@@ -40,6 +40,7 @@ namespace FinanceTracker.API.Controllers
             var _userId = GetUserId();
             var category = await _catagoryService.GetCategoryByIdAsync(id, _userId);
             if (category == null) return NotFound();
+            
             return Ok(category);
         }
         [HttpPost]

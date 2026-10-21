@@ -12,6 +12,7 @@ namespace FinanceTracker.API.Dependency_Injection
             services.AddScoped<IPasswordHasher, PasswordHasherService>();
             services.AddScoped<ITokenService, TokenService>();
             services.AddScoped<IAuthService, AuthService>();
+            services.AddScoped<IInsightService, InsightService>();
             return services;
         }
     }

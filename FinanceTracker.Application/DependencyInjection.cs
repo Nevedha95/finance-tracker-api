@@ -2,6 +2,7 @@
 using FinanceTracker.Application.Interfaces;
 using Microsoft.Extensions.DependencyInjection;
 
+
 namespace FinanceTracker.Application
 {
     public static class DependencyInjection
@@ -10,6 +11,7 @@ namespace FinanceTracker.Application
         {
             services.AddScoped<IExpenseService, ExpenseService>();
             services.AddScoped<ICatagoryService, CatagoryService>();
+           services.AddScoped<IInsightService, InsightService>();
             return services;
         }
     }

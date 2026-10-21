@@ -30,7 +30,7 @@ namespace FinanceTracker.Test
                 {
                new Expense
                  {
-                   Id =userId,
+                   Id =Guid.NewGuid(),
                    Title = "Test Expense",
                    Notes = "Test Notes",
                    Date = DateTime.UtcNow,
